@@ -158,5 +158,9 @@ As at 23 November 2026, `admin-phase3-instructions.json` still includes blanket 
 
 **For general event research, follow this file's general eligibility rules rather than the blanket mixed-gender/darkroom exclusion.** Venue discovery, public cruising-area research and Weekly Picks still have their own separate requirements. The admin panel may need its editable rules updated separately to use this policy automatically; merely saving this Markdown file does **not** itself rewrite `admin-phase3-instructions.json`.
 
+## Organon Local — processing and efficiency (6 December 2026)
+
+For data-heavy work, follow [BACKROOM_ORGANON_PROCESSING_INSTRUCTIONS.md](https://github.com/cinaedvsstudios/Backroom-site/blob/main/BACKROOM_ORGANON_PROCESSING_INSTRUCTIONS.md). When the Local File Access / Organon connector is available, check server_info and use the local checkout (F:\GITHUB\Backroom-site) after verifying freshness against GitHub main. Prefer local structured queries, grouping, exact-ID comparisons, cross-reference checks, approved scoped Python jobs and staged import validation over reading or rewriting entire databases in chat. Read only the relevant Organon Processing Instructions.md section. Preserve the existing source coverage, evidence, checkpoint and approval requirements. If the connector or local execution is unavailable, fall back to the existing GitHub/web workflow. This is a processing improvement only; it does not alter eligibility, schema, publication or approval rules.
+
 ---
 **End of General Events Research & Import Instructions v1.0.**

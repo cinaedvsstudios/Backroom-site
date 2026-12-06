@@ -341,4 +341,8 @@ Never describe a proposed action as completed; use explicit status labels for co
 11. **Do not overwrite or modify unrelated repository files.**
 12. **If large databases or image tools are inaccessible, report the exact blocker and do only the reliably supported work.**
 
+## Organon Local — processing and efficiency (6 December 2026)
+
+For data-heavy work, follow [BACKROOM_ORGANON_PROCESSING_INSTRUCTIONS.md](https://github.com/cinaedvsstudios/Backroom-site/blob/main/BACKROOM_ORGANON_PROCESSING_INSTRUCTIONS.md). When the Local File Access / Organon connector is available, check server_info and use the local checkout (F:\GITHUB\Backroom-site) after verifying freshness against GitHub main. Prefer local structured queries, grouping, exact-ID comparisons, cross-reference checks, approved scoped Python jobs and staged import validation over reading or rewriting entire databases in chat. Read only the relevant Organon Processing Instructions.md section. Preserve the existing source coverage, evidence, checkpoint and approval requirements. If the connector or local execution is unavailable, fall back to the existing GitHub/web workflow. This is a processing improvement only; it does not alter eligibility, schema, publication or approval rules.
+
 **End of master instructions.**
