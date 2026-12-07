@@ -1,5 +1,5 @@
 # New Year's promos — preliminary shortlists
-Updated 2026-12-03. Production: 15 December. Further search next week and final check before production.
+Updated 2026-12-07. Production: 15 December. Further search next week and final check before production.
 Two separate promos: saunas and parties. Dates 30 December 2026–1 January 2027.
 All entries provisional; individual source verification and events.json reconciliation still needed. Times below are preliminary local times, not independently verified in this save operation.
 
@@ -48,3 +48,17 @@ All entries provisional; individual source verification and events.json reconcil
 - 1 Jan | The Hague, Netherlands | The Boss — Happy New Year | 15:00
 
 Totals: 13 sauna candidates, 23 party candidates. Consider combining Kaiserbründl sessions in one promo entry. No final selection yet.
+
+## 7 December verification and additional candidates
+### Saunas
+- NEW — 1 Jan | Berlin, Germany | BOILER Neujahrs-Docking | official advance time-slot tickets; sauna open continuously 31 Dec 12:00–2 Jan 06:00. Event start time not confirmed. https://boiler-berlin.de/events/neujahrs-docking-2025-2-476/?occurrence=2027-01-01
+- Existing Cologne Phoenix Silvester: official venue advertises Silvester; secondary calendar lists 18:00; confirm exact time with venue. https://koeln.phoenixsaunen.net/ ; https://gaycation.eu/de/new-years-eve
+- Existing Munich Deutsche Eiche 31 Dec: official event confirms date and complimentary early-evening Bavarian buffet while available; buffet time not fixed. https://www.deutsche-eiche.de/en/service/events/silvester-in-der-sauna/
+- Existing Hamburg Apollo 31 Dec: 18:30, €33; 1 Jan Fetish Night also advertised, start time not confirmed. https://www.apollosauna.de/
+- Existing Leipzig Stargayte & COCKS: confirmed 31 Dec 19:00–1 Jan 03:00; both closed for remainder of 1 Jan. https://stargayte.de/en/events/new-years-eve-2026/
+### Parties
+- NEW — 1 Jan | Cologne, Germany | GreenKomm New Year 2027 | 06:00 | Nachtflug | https://www.greenkomm.com/ ; https://greenkomm.ticket.io/7OPh7K8V/
+- Existing Madrid WE NYF Astral: expand existing entry, not a duplicate. Full festival 29 Dec–2 Jan: Candy (29 Dec), Macho (30 Dec), Astral (31 Dec), Tarot Picante (1 Jan), Guapo (2 Jan). https://wepartyontour.com/new-year-festival-2027
+- Existing Stockholm SLM New Year's Eve Party: confirmed on official December calendar. https://slmstockholm.se/en/calendar/
+
+Revised totals: 14 sauna candidates, 24 party candidates. Madrid festival expansion counted once. Other entries remain provisional; final eligibility, tickets and database reconciliation pending. Chris intends to begin publishing during week of 14 December; production target remains 15 December.
