@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "created": "2026-11-13",
-  "scope": "Deduplicated Phase 3 seed Source Library: one canonical research URL per row, with all 192 original source entries retained in source_references; 102 exact Collector lines remain in their archival text file. Venue/event record links and cruising research registry URLs load dynamically; no URL has been live-checked by this deduplication. Extended 2026-11-23 with 33 nonduplicate native-language/event-calendar sources from a 36-URL research shortlist; original archival snapshot is unchanged.",
+  "scope": "Deduplicated Phase 3 seed Source Library: one canonical research URL per row, with all 192 original source entries retained in source_references; 102 exact Collector lines remain in their archival text file. Venue/event record links and cruising research registry URLs load dynamically; no URL has been live-checked by this deduplication. Extended 2026-11-23 with 33 nonduplicate native-language/event-calendar sources from a 36-URL research shortlist; original archival snapshot is unchanged. Extended 2026-12-07 with 5 French event research URLs.",
   "sources": [
     {
       "id": "SEED-001",
@@ -6505,6 +6505,171 @@
         }
       ],
       "duplicate_reference_count": 0
+    },
+    {
+      "id": "FR-20261207-001",
+      "name": "AgendaQ",
+      "url": "https://www.agendaq.fr/fr/agenda",
+      "kind": "calendar",
+      "workflows": [
+        "events"
+      ],
+      "regions": [
+        "france"
+      ],
+      "provenance": "French event research — 2026-12-07",
+      "verification": "Calendar dates not accessible during December research",
+      "enabled": true,
+      "source_references": [
+        {
+          "id": "FR-20261207-001",
+          "name": "AgendaQ",
+          "url": "https://www.agendaq.fr/fr/agenda",
+          "kind": "calendar",
+          "workflows": [
+            "events"
+          ],
+          "regions": [
+            "france"
+          ],
+          "provenance": "French event research — 2026-12-07",
+          "verification": "Calendar dates not accessible during December research",
+          "enabled": true
+        }
+      ],
+      "duplicate_reference_count": 0
+    },
+    {
+      "id": "FR-20261207-002",
+      "name": "AgendaQ — Fetish events",
+      "url": "https://www.agendaq.fr/fr/fetish-events",
+      "kind": "calendar",
+      "workflows": [
+        "events"
+      ],
+      "regions": [
+        "france"
+      ],
+      "provenance": "French event research — 2026-12-07",
+      "verification": "Calendar dates not accessible during December research",
+      "enabled": true,
+      "source_references": [
+        {
+          "id": "FR-20261207-002",
+          "name": "AgendaQ — Fetish events",
+          "url": "https://www.agendaq.fr/fr/fetish-events",
+          "kind": "calendar",
+          "workflows": [
+            "events"
+          ],
+          "regions": [
+            "france"
+          ],
+          "provenance": "French event research — 2026-12-07",
+          "verification": "Calendar dates not accessible during December research",
+          "enabled": true
+        }
+      ],
+      "duplicate_reference_count": 0
+    },
+    {
+      "id": "FR-20261207-003",
+      "name": "Fetish Lyon — events",
+      "url": "https://fetishlyon.fr/evenements/",
+      "kind": "organiser",
+      "workflows": [
+        "events"
+      ],
+      "regions": [
+        "france"
+      ],
+      "provenance": "French event research — 2026-12-07",
+      "verification": "Dated December and January events verified",
+      "enabled": true,
+      "source_references": [
+        {
+          "id": "FR-20261207-003",
+          "name": "Fetish Lyon — events",
+          "url": "https://fetishlyon.fr/evenements/",
+          "kind": "organiser",
+          "workflows": [
+            "events"
+          ],
+          "regions": [
+            "france"
+          ],
+          "provenance": "French event research — 2026-12-07",
+          "verification": "Dated December and January events verified",
+          "enabled": true
+        }
+      ],
+      "duplicate_reference_count": 0
+    },
+    {
+      "id": "FR-20261207-004",
+      "name": "VendrediX — dates",
+      "url": "https://vendredix.fr/dates/",
+      "kind": "organiser",
+      "workflows": [
+        "events"
+      ],
+      "regions": [
+        "france"
+      ],
+      "provenance": "French event research — 2026-12-07",
+      "verification": "Dated December and January events verified",
+      "enabled": true,
+      "source_references": [
+        {
+          "id": "FR-20261207-004",
+          "name": "VendrediX — dates",
+          "url": "https://vendredix.fr/dates/",
+          "kind": "organiser",
+          "workflows": [
+            "events"
+          ],
+          "regions": [
+            "france"
+          ],
+          "provenance": "French event research — 2026-12-07",
+          "verification": "Dated December and January events verified",
+          "enabled": true
+        }
+      ],
+      "duplicate_reference_count": 0
+    },
+    {
+      "id": "FR-20261207-005",
+      "name": "Gaycation — parties",
+      "url": "https://gaycation.eu/parties",
+      "kind": "directory",
+      "workflows": [
+        "events"
+      ],
+      "regions": [
+        "france"
+      ],
+      "provenance": "French event research — 2026-12-07",
+      "verification": "Dated French events verified",
+      "enabled": true,
+      "source_references": [
+        {
+          "id": "FR-20261207-005",
+          "name": "Gaycation — parties",
+          "url": "https://gaycation.eu/parties",
+          "kind": "directory",
+          "workflows": [
+            "events"
+          ],
+          "regions": [
+            "france"
+          ],
+          "provenance": "French event research — 2026-12-07",
+          "verification": "Dated French events verified",
+          "enabled": true
+        }
+      ],
+      "duplicate_reference_count": 0
     }
   ],
   "collector_snapshot": {
@@ -6517,8 +6682,8 @@
   },
   "deduplication": {
     "method": "Use same canonical URL key as admin-phase3-data.js: normalize http/https and www, drop trailing slash, remove utm_/fbclid/gclid query tracking. Preserve path case, meaningful query strings and fragments; retain exact URLs and all source IDs in source_references.",
-    "source_entries_before": 225,
-    "canonical_url_count": 155,
+    "source_entries_before": 230,
+    "canonical_url_count": 160,
     "duplicate_entry_count": 70,
     "exact_string_duplicate_count": 40,
     "normalized_variant_duplicate_count": 30,
@@ -6527,7 +6692,8 @@
     "original_entries_preserved_in_references": 192,
     "original_102_url_archival_path": "scraping/Backroom_scraping_source_URLs_102_2026-11-06.txt",
     "note": "Deduplication here applies only to the built-in seed catalogue. Live record URLs, cruising research registry and venue audit are deduplicated dynamically when loaded, with original files unchanged. Active seed library extended on 2026-11-23 by 33 distinct local-language/specialist event sources; original 102-line collector archive remains unchanged.",
-    "new_native_event_sources_2026_11_23": 33
+    "new_native_event_sources_2026_11_23": 33,
+    "new_fr_event_sources_2026_12_07": 5
   },
-  "last_extended": "2026-11-23"
+  "last_extended": "2026-12-07"
 }
